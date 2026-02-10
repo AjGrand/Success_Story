@@ -48,7 +48,7 @@ header p {
 .timeline-item {
   position: relative;
   padding-left: 80px; /* Space for the line and dot */
-  margin-bottom: 80px; /* Increased space between items for even spread */
+  margin-bottom: 150px; /* Increased space between items for even spread */
   background-color: #FFF8DC; /* Cream color */
   padding: 20px;
   padding-left: 80px;
